@@ -14,3 +14,6 @@ example.*
 *.log
 tests/test-*.spec.ts
 .DS_Store
+
+# Playwright
+/playwright/.auth/
